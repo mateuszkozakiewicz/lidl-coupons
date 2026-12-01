@@ -3,7 +3,7 @@ module github.com/mateuszkozakiewicz/lidl-coupons
 go 1.26.5
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gtuk/discordwebhook v1.2.0
 	github.com/mxschmitt/playwright-go v0.6401.0
 	github.com/rs/zerolog v1.35.1
