@@ -19,6 +19,15 @@
       "automergeStrategy": "squash"
     },
     {
+      "matchManagers": ["dockerfile"],
+      "matchDatasources": ["deb"],
+      "registryUrls": [
+        "https://deb.debian.org/debian?suite=trixie&components=main&binaryArch=amd64",
+        "https://deb.debian.org/debian?suite=trixie-updates&components=main&binaryArch=amd64",
+        "https://deb.debian.org/debian-security?suite=trixie-security&components=main&binaryArch=amd64"
+      ]
+    },
+    {
       "matchFileNames": ["**/go.mod"],
       "groupName": "go.mod dependencies"
     }
