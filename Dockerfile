@@ -5,7 +5,7 @@ WORKDIR /app
 ENV HOME=/app
 ENV PLAYWRIGHT_BROWSERS_PATH=/app/.cache
 
-RUN apt-get update && apt-get install -y --no-install-recommends xvfb=2:21.1.16-1.3+deb13u3 && rm -rf /var/lib/apt/lists/* && \
+RUN apt-get update && apt-get install -y --no-install-recommends xvfb=2:21.1.16-1.3+deb13u4 && rm -rf /var/lib/apt/lists/* && \
   useradd --uid 65532 -m -d /app --shell /bin/bash nonroot && \
   mkdir -p /tmp/.X11-unix && chmod 1777 /tmp/.X11-unix
 
